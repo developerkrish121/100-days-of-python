@@ -18,7 +18,8 @@ This repository documents my daily progress, coding exercises, challenges, notes
 | Day 01 | Band Name Generator | Completed |
 | Day 02 | Python Data Types and Exercises | Completed |
 | Day 03 | Conditional Statements and Control Flow | Completed |
-| Day 04 | Coming Soon | Pending |
+| Day 04 | Randomisation and Python Lists | Completed |
+| Day 05 | Coming Soon | Pending |
 
 ## Repository Structure
 
@@ -33,6 +34,9 @@ This repository documents my daily progress, coding exercises, challenges, notes
 │   └── task.py
 │
 ├── DAY-03/
+│   └── Python exercises and projects
+│
+├── DAY-04/
 │   └── Python exercises and projects
 │
 ├── README.md
@@ -86,6 +90,19 @@ Practiced Python decision-making and control flow through coding exercises.
 - Logical operators
 - Decision-making in Python
 
+### Day 04 – Randomisation and Python Lists
+
+Explored randomisation and Python lists through coding exercises and practical challenges.
+
+**Concepts practiced:**
+- Random module
+- Generating random numbers
+- Python lists
+- Accessing list elements
+- Modifying list elements
+- List indexing
+- Nested lists
+
 ## Learning Goals
 
 - Understand Python fundamentals.
@@ -96,7 +113,7 @@ Practiced Python decision-making and control flow through coding exercises.
 
 ## Progress
 
-**Day 03 / 100 Completed**
+**Day 04 / 100 Completed**
 
 This repository will be updated regularly as I progress through the course.
 
