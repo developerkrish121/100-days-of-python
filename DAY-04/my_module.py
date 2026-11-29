@@ -1,0 +1,1 @@
+my_favouate_number = 5
