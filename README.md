@@ -19,7 +19,8 @@ This repository documents my daily progress, coding exercises, challenges, notes
 | Day 02 | Python Data Types and Exercises | Completed |
 | Day 03 | Conditional Statements and Control Flow | Completed |
 | Day 04 | Randomisation and Python Lists | Completed |
-| Day 05 | Coming Soon | Pending |
+| Day 05 | Python Loops and Password Generator | Completed |
+| Day 06 | Coming Soon | Pending |
 
 ## Repository Structure
 
@@ -37,6 +38,9 @@ This repository documents my daily progress, coding exercises, challenges, notes
 │   └── Python exercises and projects
 │
 ├── DAY-04/
+│   └── Python exercises and projects
+│
+├── DAY-05/
 │   └── Python exercises and projects
 │
 ├── README.md
@@ -103,6 +107,19 @@ Explored randomisation and Python lists through coding exercises and practical c
 - List indexing
 - Nested lists
 
+### Day 05 – Python Loops and Password Generator
+
+Practiced loops and iterative programming through Python exercises and a password generator project.
+
+**Concepts practiced:**
+- `for` loops
+- `while` loops
+- `range()` function
+- Iteration
+- Working with lists
+- Random module
+- Password generation logic
+
 ## Learning Goals
 
 - Understand Python fundamentals.
@@ -113,7 +130,7 @@ Explored randomisation and Python lists through coding exercises and practical c
 
 ## Progress
 
-**Day 04 / 100 Completed**
+**Day 05 / 100 Completed**
 
 This repository will be updated regularly as I progress through the course.
 
